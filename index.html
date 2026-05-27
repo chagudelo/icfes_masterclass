@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterclass ICFES Saber 11° - Asegura tu Futuro Universitario</title>
+    <meta name="description" content="Regístrate gratis a la Masterclass definitiva de preparación para el ICFES Saber 11°. Aprende estrategias, técnicas de descarte y eleva tu puntaje para acceder a las mejores universidades de Colombia.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fondo Animado con Orbes y Rejilla -->
+    <div class="bg-glow-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Barra de Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand-group">
+                <a href="#" class="nav-logo" id="navLogo">
+                    <span class="logo-accent">ICFES</span>Masterclass
+                </a>
+                <div class="nav-sponsor-divider"></div>
+                <div class="nav-sponsor">
+                    <img src="assets/logo_colegio.png" alt="Logo Colegio Anglocanadiense" class="nav-sponsor-img">
+                    <span class="nav-sponsor-name">Anglocanadiense</span>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-secondary nav-admin-btn" id="toggleAdminBtnTop">
+                    <i class="fa-solid fa-chart-line"></i> <span>Panel Admin</span>
+                </button>
+                <a href="#registro" class="btn btn-primary" id="navRegisterCTA">Registrarme Gratis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        
+        <!-- VISTA DE ESTUDIANTE (LANDING & REGISTRO) -->
+        <section id="studentView" class="view-section active">
+            <!-- Hero Section -->
+            <header class="hero-section">
+                <div class="sponsor-badge-container">
+                    <div class="sponsor-badge">
+                        <img src="assets/logo_colegio.png" alt="Logo Colegio Anglocanadiense de Neiva" class="sponsor-logo">
+                        <div class="sponsor-text">
+                            <span class="sponsor-label">PROMOVIDO POR EL</span>
+                            <span class="sponsor-name">Colegio Anglocanadiense de Neiva</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-tag">
+                    <span class="tag-badge"><i class="fa-solid fa-graduation-cap"></i> 100% Gratuito y En Vivo</span>
+                </div>
+                <h1 class="hero-title">Domina el Saber 11°: Tu Pase a la Universidad</h1>
+                <p class="hero-subtitle">Participa en la Masterclass definitiva donde aprenderás técnicas de descarte rápido, resolución de preguntas trampa y la estrategia para superar los 400 puntos.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="#registro" class="btn btn-primary btn-lg pulse-effect">Asegurar Cupo Inmediatamente</a>
+                    <a href="#beneficios" class="btn btn-outline btn-lg">Conocer Temario</a>
+                </div>
+
+                <!-- Temporizador Regresivo -->
+                <div class="countdown-container">
+                    <p class="countdown-label">Faltan solo para iniciar:</p>
+                    <div class="countdown-timer" id="countdownTimer">
+                        <div class="countdown-card">
+                            <span class="countdown-val" id="days">00</span>
+                            <span class="countdown-unit">Días</span>
+                        </div>
+                        <div class="countdown-card">
+                            <span class="countdown-val" id="hours">00</span>
+                            <span class="countdown-unit">Horas</span>
+                        </div>
+                        <div class="countdown-card">
+                            <span class="countdown-val" id="minutes">00</span>
+                            <span class="countdown-unit">Min</span>
+                        </div>
+                        <div class="countdown-card">
+                            <span class="countdown-val" id="seconds">00</span>
+                            <span class="countdown-unit">Seg</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Sección de Beneficios / Tarjetas -->
+            <section id="beneficios" class="benefits-section">
+                <div class="section-header">
+                    <h2 class="section-title">¿Qué aprenderás en esta Masterclass?</h2>
+                    <p class="section-desc">Diseñado especialmente para estudiantes colombianos cursando 10°, 11° o bachilleres listos para mejorar su puntaje.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Estrategias de Descarte</h3>
+                        <p>Aprende a identificar respuestas incorrectas en segundos y optimiza tu tiempo de respuesta por pregunta.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="card-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                        <h3>Preguntas Trampa</h3>
+                        <p>Descubre el diseño de las preguntas del ICFES y evita los distractores clásicos que restan puntaje.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Fórmulas Clave</h3>
+                        <p>Dominio rápido de conceptos esenciales de Matemáticas y Ciencias Naturales que salen en el 80% del examen.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="card-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                        <h3>Lectura Crítica Inteligente</h3>
+                        <p>Técnicas de escaneo de textos largos para responder de forma precisa sin tener que releer múltiples veces.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Áreas Evaluadas -->
+            <section class="subjects-section">
+                <div class="section-header">
+                    <h2 class="section-title">Áreas Clave que Dominarás</h2>
+                    <p class="section-desc">Estrategias y resúmenes enfocados en los cinco componentes oficiales evaluados por el ICFES.</p>
+                </div>
+                <div class="subjects-selector">
+                    <div class="subject-item active" data-subject="mat">
+                        <div class="subject-icon"><i class="fa-solid fa-calculator"></i></div>
+                        <span>Matemáticas</span>
+                    </div>
+                    <div class="subject-item" data-subject="lec">
+                        <div class="subject-icon"><i class="fa-solid fa-book"></i></div>
+                        <span>Lectura Crítica</span>
+                    </div>
+                    <div class="subject-item" data-subject="nat">
+                        <div class="subject-icon"><i class="fa-solid fa-flask"></i></div>
+                        <span>C. Naturales</span>
+                    </div>
+                    <div class="subject-item" data-subject="soc">
+                        <div class="subject-icon"><i class="fa-solid fa-users"></i></div>
+                        <span>Sociales y C.</span>
+                    </div>
+                    <div class="subject-item" data-subject="ing">
+                        <div class="subject-icon"><i class="fa-solid fa-language"></i></div>
+                        <span>Inglés</span>
+                    </div>
+                </div>
+                <div class="subject-detail-card" id="subjectDetailCard">
+                    <div class="subject-detail-content">
+                        <h3 id="subjectTitle">Matemáticas en el ICFES</h3>
+                        <p id="subjectDesc">Representa el 20% del puntaje total. Aprenderás a dominar la interpretación de gráficas, álgebra elemental, estadística básica y geometría conceptual rápida para resolver problemas sin cálculos engorrosos.</p>
+                        <ul class="subject-bullets" id="subjectBullets">
+                            <li><i class="fa-solid fa-check text-accent"></i> Regla de tres simple y compuesta en problemas reales.</li>
+                            <li><i class="fa-solid fa-check text-accent"></i> Interpretación rápida de tablas estadísticas y diagramas.</li>
+                            <li><i class="fa-solid fa-check text-accent"></i> Conceptos de probabilidad y geometría aplicada.</li>
+                        </ul>
+                    </div>
+                    <div class="subject-detail-badge">
+                        <div class="badge-label">Preguntas clave</div>
+                        <div class="badge-number">24</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección del Formulario de Registro / Ticket de Éxito -->
+            <section id="registro" class="registration-section">
+                <!-- FORMULARIO DE REGISTRO -->
+                <div class="registration-card" id="formWrapper">
+                    <div class="reg-form-header">
+                        <h2>Regístrate a la Masterclass</h2>
+                        <p>Completa tus datos para reservar tu cupo digital y recibir los accesos por correo y WhatsApp.</p>
+                    </div>
+                    
+                    <form id="registerForm" novalidate>
+                        <div class="form-grid">
+                            <!-- Nombre -->
+                            <div class="form-group">
+                                <label for="fullName">Nombre Completo <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="fullName" name="fullName" placeholder="Ej. Juan Pérez" required>
+                                </div>
+                                <span class="error-msg" id="fullNameError">Este campo es requerido.</span>
+                            </div>
+
+                            <!-- Correo -->
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" placeholder="Ej. juan.perez@gmail.com" required>
+                                </div>
+                                <span class="error-msg" id="emailError">Ingresa un correo electrónico válido.</span>
+                            </div>
+
+                            <!-- Celular / WhatsApp -->
+                            <div class="form-group">
+                                <label for="phone">Número de Celular / WhatsApp <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-brands fa-whatsapp input-icon"></i>
+                                    <span class="phone-prefix">+57</span>
+                                    <input type="tel" id="phone" name="phone" placeholder="300 123 4567" maxlength="10" required>
+                                </div>
+                                <span class="error-msg" id="phoneError">Ingresa un número celular válido (10 dígitos).</span>
+                            </div>
+
+                            <!-- Departamento -->
+                            <div class="form-group">
+                                <label for="department">Departamento en Colombia <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-map-location-dot input-icon"></i>
+                                    <select id="department" name="department" required>
+                                        <option value="" disabled selected>Selecciona tu departamento</option>
+                                        <option value="Antioquia">Antioquia</option>
+                                        <option value="Atlántico">Atlántico</option>
+                                        <option value="Bogotá D.C.">Bogotá D.C.</option>
+                                        <option value="Bolívar">Bolívar</option>
+                                        <option value="Boyacá">Boyacá</option>
+                                        <option value="Caldas">Caldas</option>
+                                        <option value="Cesar">Cesar</option>
+                                        <option value="Córdoba">Córdoba</option>
+                                        <option value="Cundinamarca">Cundinamarca</option>
+                                        <option value="Huila">Huila</option>
+                                        <option value="Magdalena">Magdalena</option>
+                                        <option value="Meta">Meta</option>
+                                        <option value="Nariño">Nariño</option>
+                                        <option value="Norte de Santander">Norte de Santander</option>
+                                        <option value="Quindío">Quindío</option>
+                                        <option value="Risaralda">Risaralda</option>
+                                        <option value="Santander">Santander</option>
+                                        <option value="Sucre">Sucre</option>
+                                        <option value="Tolima">Tolima</option>
+                                        <option value="Valle del Cauca">Valle del Cauca</option>
+                                        <option value="Otros">Otro Departamento</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="departmentError">Selecciona un departamento.</span>
+                            </div>
+
+                            <!-- Colegio -->
+                            <div class="form-group">
+                                <label for="school">Nombre de tu Colegio <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-school input-icon"></i>
+                                    <input type="text" id="school" name="school" placeholder="Ej. Institución Educativa Nacional" required>
+                                </div>
+                                <span class="error-msg" id="schoolError">Ingresa el nombre de tu colegio.</span>
+                            </div>
+
+                            <!-- Grado -->
+                            <div class="form-group">
+                                <label for="grade">Grado Escolar Actual <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-list-ol input-icon"></i>
+                                    <select id="grade" name="grade" required>
+                                        <option value="" disabled selected>Selecciona tu grado</option>
+                                        <option value="10°">10° Grado (Pre-Saber)</option>
+                                        <option value="11°">11° Grado (Prueba Oficial)</option>
+                                        <option value="Graduado">Ya me gradué / Bachiller</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="gradeError">Selecciona tu grado actual.</span>
+                            </div>
+
+                            <!-- Materia más difícil -->
+                            <div class="form-group full-width">
+                                <label for="weakSubject">¿Cuál es el área que más se te dificulta en el ICFES? <span class="required">*</span></label>
+                                <div class="subject-radio-group">
+                                    <label class="subject-radio-card">
+                                        <input type="radio" name="weakSubject" value="Matemáticas" required>
+                                        <div class="radio-content">
+                                            <i class="fa-solid fa-calculator"></i>
+                                            <span>Matemáticas</span>
+                                        </div>
+                                    </label>
+                                    <label class="subject-radio-card">
+                                        <input type="radio" name="weakSubject" value="Lectura Crítica">
+                                        <div class="radio-content">
+                                            <i class="fa-solid fa-book"></i>
+                                            <span>Lectura Crítica</span>
+                                        </div>
+                                    </label>
+                                    <label class="subject-radio-card">
+                                        <input type="radio" name="weakSubject" value="Ciencias Naturales">
+                                        <div class="radio-content">
+                                            <i class="fa-solid fa-flask"></i>
+                                            <span>C. Naturales</span>
+                                        </div>
+                                    </label>
+                                    <label class="subject-radio-card">
+                                        <input type="radio" name="weakSubject" value="Sociales y C.">
+                                        <div class="radio-content">
+                                            <i class="fa-solid fa-users"></i>
+                                            <span>Sociales</span>
+                                        </div>
+                                    </label>
+                                    <label class="subject-radio-card">
+                                        <input type="radio" name="weakSubject" value="Inglés">
+                                        <div class="radio-content">
+                                            <i class="fa-solid fa-language"></i>
+                                            <span>Inglés</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <span class="error-msg text-center" id="weakSubjectError">Elige una de las materias evaluadas.</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitFormBtn">
+                            <i class="fa-solid fa-paper-plane"></i> Completar Registro Gratis
+                        </button>
+                    </form>
+                </div>
+
+                <!-- TICKET DIGITAL DE ÉXITO (HIDDEN POR DEFECTO) -->
+                <div class="success-ticket-container hidden" id="successWrapper">
+                    <div class="success-header">
+                        <div class="success-icon-badge"><i class="fa-solid fa-circle-check"></i></div>
+                        <h2>¡Inscripción Completada con Éxito!</h2>
+                        <p>Tu cupo ha sido reservado. A continuación tienes tu entrada digital personalizada.</p>
+                    </div>
+
+                    <!-- El ticket interactivo -->
+                    <div class="ticket-perspective">
+                        <div class="ticket-card" id="digitalTicket">
+                            <div class="ticket-glow"></div>
+                            
+                            <!-- Parte Izquierda del Ticket (Principal) -->
+                            <div class="ticket-main">
+                                <div class="ticket-header">
+                                    <div class="ticket-logo-group">
+                                        <div class="ticket-logo">
+                                            <span>ICFES</span> MASTERCLASS
+                                        </div>
+                                        <div class="ticket-sponsor-sub">Auspiciado por: Colegio Anglocanadiense</div>
+                                    </div>
+                                    <div class="ticket-category">PASE DE ACCESO PREMIUM</div>
+                                </div>
+                                
+                                <div class="ticket-title-block">
+                                    <span class="ticket-event-label">CONFERENCIA EXCLUSIVA</span>
+                                    <h3 class="ticket-event-name">Fórmulas & Estrategias Saber 11°</h3>
+                                </div>
+
+                                <div class="ticket-student-info">
+                                    <div class="info-group">
+                                        <span class="info-label">ESTUDIANTE</span>
+                                        <span class="info-value" id="ticketStudentName">CARLOS EDUARDO GÓMEZ</span>
+                                    </div>
+                                    <div class="info-group">
+                                        <span class="info-label">COLEGIO</span>
+                                        <span class="info-value" id="ticketStudentSchool">Colegio Mayor de Bogotá</span>
+                                    </div>
+                                </div>
+
+                                <div class="ticket-footer-details">
+                                    <div class="detail-item">
+                                        <i class="fa-solid fa-calendar-day"></i>
+                                        <div>
+                                            <span class="detail-label">FECHA</span>
+                                            <span class="detail-val" id="ticketDate">Sábado, 13 de Junio</span>
+                                        </div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fa-solid fa-clock"></i>
+                                        <div>
+                                            <span class="detail-label">HORA</span>
+                                            <span class="detail-val">09:00 AM (COL)</span>
+                                        </div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fa-solid fa-video"></i>
+                                        <div>
+                                            <span class="detail-label">LUGAR</span>
+                                            <span class="detail-val text-accent">YouTube Live & Zoom</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Parte Derecha del Ticket (Stub/Colilla desprendible) -->
+                            <div class="ticket-stub">
+                                <div class="stub-notch-top"></div>
+                                <div class="stub-notch-bottom"></div>
+                                
+                                <div class="stub-inner">
+                                    <div class="stub-header">
+                                        <span class="ticket-id" id="ticketNumber">#ICFES-4859</span>
+                                    </div>
+                                    
+                                    <!-- QR Code Generado por API -->
+                                    <div class="stub-qr">
+                                        <img src="" alt="Código QR de Acceso" id="ticketQR">
+                                        <div class="qr-placeholder hidden" id="qrPlaceholder">
+                                            <i class="fa-solid fa-qrcode"></i>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="stub-footer">
+                                        <span class="stub-label">ENFOQUE CLAVE</span>
+                                        <span class="stub-val" id="ticketFocus">MATEMÁTICAS</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botones de Acción Post Registro -->
+                    <div class="success-actions">
+                        <button class="btn btn-secondary" id="printTicketBtn">
+                            <i class="fa-solid fa-print"></i> Guardar Ticket (PDF)
+                        </button>
+                        <a href="#" target="_blank" class="btn btn-whatsapp" id="whatsappShareBtn">
+                            <i class="fa-brands fa-whatsapp"></i> Unirse al Grupo de WhatsApp de Apoyo
+                        </a>
+                        <button class="btn btn-link" id="registerAnotherBtn">Registrar a un Compañero</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Preguntas Frecuentes (FAQ) -->
+            <section class="faq-section">
+                <div class="section-header">
+                    <h2 class="section-title">Preguntas Frecuentes</h2>
+                    <p class="section-desc">¿Tienes dudas? Aquí te respondemos las preguntas más comunes sobre la Masterclass.</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿La Masterclass realmente es 100% gratuita?</span>
+                            <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>¡Sí, totalmente! La Masterclass es patrocinada por nuestro programa de excelencia académica para apoyar a los estudiantes colombianos a ingresar a la educación superior pública o conseguir becas (Generación E / Distinción Andrés Bello).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Quedará grabada la sesión?</span>
+                            <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>La sesión se transmitirá en vivo y solo estará disponible en diferido durante las 24 horas posteriores para los estudiantes registrados que tengan su ticket premium.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Para qué grado escolar está recomendada?</span>
+                            <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Principalmente para estudiantes de Grado 11° que presentan la prueba oficial, Grado 10° que desean hacer Pre-Saber como entrenamiento, y egresados de años anteriores que buscan repetir el examen para subir su puntaje y aplicar de nuevo a universidades.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Entregan material de estudio adicional?</span>
+                            <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>¡Sí! Todos los estudiantes inscritos recibirán un cuadernillo PDF digital de obsequio con preguntas resueltas y el "Cheat Sheet" de fórmulas fundamentales para el ICFES Saber 11° al unirse al grupo de WhatsApp de apoyo.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+
+        <!-- VISTA DEL ADMINISTRADOR (DASHBOARD) -->
+        <section id="adminView" class="view-section">
+            <div class="admin-container">
+                <!-- Encabezado del Dashboard -->
+                <div class="admin-header-row">
+                    <div>
+                        <span class="admin-badge"><i class="fa-solid fa-lock"></i> Panel Administrativo Interno</span>
+                        <h2 class="admin-title">Estadísticas & Control de Registros</h2>
+                    </div>
+                    <button class="btn btn-secondary" id="exitAdminBtn">
+                        <i class="fa-solid fa-arrow-left"></i> Volver a la Landing Page
+                    </button>
+                </div>
+
+                <!-- Tarjetas de Métricas Principales -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon bg-indigo"><i class="fa-solid fa-users"></i></div>
+                        <div class="metric-details">
+                            <span class="metric-label">Total Estudiantes</span>
+                            <h3 class="metric-val" id="statTotalUsers">0</h3>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon bg-yellow"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="metric-details">
+                            <span class="metric-label">Mayor Dificultad</span>
+                            <h3 class="metric-val" id="statTopWeakSubject">-</h3>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon bg-teal"><i class="fa-solid fa-map-pin"></i></div>
+                        <div class="metric-details">
+                            <span class="metric-label">Depto Líder</span>
+                            <h3 class="metric-val" id="statTopDept">-</h3>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon bg-green"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="metric-details">
+                            <span class="metric-label">% En Grado 11°</span>
+                            <h3 class="metric-val" id="statGradePercent">0%</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gráficos de Estadísticas Rápidas -->
+                <div class="charts-row">
+                    <!-- Distribución por Materias -->
+                    <div class="chart-card">
+                        <h4>Distribución de Áreas de Dificultad</h4>
+                        <div class="css-chart" id="weakSubjectsChart">
+                            <!-- Inyectado dinámicamente con JS -->
+                        </div>
+                    </div>
+                    
+                    <!-- Distribución por Grado Escolar -->
+                    <div class="chart-card">
+                        <h4>Estudiantes por Grado Escolar</h4>
+                        <div class="css-chart-grades" id="gradesChart">
+                            <!-- Inyectado dinámicamente con JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección de Tabla de Registros -->
+                <div class="table-container-card">
+                    <div class="table-actions-bar">
+                        <h3>Listado Completo de Inscritos</h3>
+                        <div class="table-filters">
+                            <div class="search-input-wrapper">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="text" id="adminSearchInput" placeholder="Buscar por nombre, correo, colegio...">
+                            </div>
+                            <select id="adminFilterSubject">
+                                <option value="">Todas las materias</option>
+                                <option value="Matemáticas">Matemáticas</option>
+                                <option value="Lectura Crítica">Lectura Crítica</option>
+                                <option value="Ciencias Naturales">Ciencias Naturales</option>
+                                <option value="Sociales y C.">Sociales y C.</option>
+                                <option value="Inglés">Inglés</option>
+                            </select>
+                            <button class="btn btn-secondary btn-icon" id="exportCsvBtn" title="Exportar Registros a CSV">
+                                <i class="fa-solid fa-file-csv"></i> <span>Exportar</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table" id="registrationsTable">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nombre Completo</th>
+                                    <th>Contacto (WhatsApp)</th>
+                                    <th>Ubicación</th>
+                                    <th>Institución / Grado</th>
+                                    <th>Mayor Dificultad</th>
+                                    <th>Fecha Registro</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tableBody">
+                                <!-- Filas inyectadas dinámicamente con JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Estado vacío si no hay registros -->
+                    <div class="table-empty-state hidden" id="tableEmptyState">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <p>No se encontraron estudiantes que coincidan con la búsqueda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-sponsor-info">
+                <img src="assets/logo_colegio.png" alt="Logo Colegio Anglocanadiense" class="footer-sponsor-logo">
+                <p>&copy; 2026 ICFES Masterclass. Promovido y auspiciado por el <strong>Colegio Anglocanadiense de Neiva</strong> para potenciar la excelencia académica.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#studentView" class="footer-link-active" id="footerHomeLink">Página Principal</a>
+                <span class="divider">|</span>
+                <button class="btn-link" id="toggleAdminBtnFooter">Acceso Administrador</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts de Firebase (Nube) -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+
+    <!-- Scripts de la Aplicación -->
+    <script src="app.js"></script>
+</body>
+</html>
